@@ -6,7 +6,7 @@
 #SBATCH --time=00:05:00
 #SBATCH --mem=6G
 #SBATCH --cpus-per-task=1
-#SBATCH --account=tommy
+#SBATCH --account=ncas_radar
 #SBATCH --partition=standard
 #SBATCH --qos=standard
 
